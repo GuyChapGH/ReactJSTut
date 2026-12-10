@@ -1,3 +1,5 @@
+import { ProductCard } from "../components/ProductCard"
+
 export function Products() {
     
     const protein = {title: "Protein Powder", desc: "Whey protein powder used for building muscle", price: 40}
@@ -10,12 +12,7 @@ export function Products() {
         <>
             {products.map((product) => {
                 return (
-                    <>
-                        <h2>{product.title}</h2>
-                        <p>{product.desc}</p>
-                        <button>${product.price}</button>
-                        <button>Add To Cart</button>
-                     </>               
+                   <ProductCard product={product}/>              
                 )
             })}
         </>

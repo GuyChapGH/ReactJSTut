@@ -8,6 +8,7 @@ export function Navbar() {
             <Link to="/products"><button className="navbutton">Products</button></Link>
             <Link to="/about"><button className="navbutton">About</button></Link>
             <Link to="/contact"><button className="navbutton">Contact</button></Link>
+            <Link to="/cart"><button className="navbutton">Cart</button></Link>
         </div>
     )
 }
