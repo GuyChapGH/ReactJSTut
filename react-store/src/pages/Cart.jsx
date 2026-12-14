@@ -1,4 +1,4 @@
-export function Cart() {
+export function Cart(cart, setCart) {
 
     return (
         <>

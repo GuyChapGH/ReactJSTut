@@ -1,6 +1,6 @@
 import { ProductCard } from "../components/ProductCard"
 
-export function Products() {
+export function Products({cart, setCart}) {
     
     const protein = {title: "Protein Powder", desc: "Whey protein powder used for building muscle", price: 40}
     const creatine = {title: "Creatine", desc: "Creatine monohydrate used to supplement your athleticism", price: 25}
@@ -12,7 +12,7 @@ export function Products() {
         <>
             {products.map((product) => {
                 return (
-                   <ProductCard product={product}/>              
+                   <ProductCard product={product} cart={cart} setCart={setCart}/>              
                 )
             })}
         </>
