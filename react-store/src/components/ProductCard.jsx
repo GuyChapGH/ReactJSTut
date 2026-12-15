@@ -12,7 +12,6 @@ export function ProductCard({product, cart, setCart}) {
             <p>{product.desc}</p>
             <button>${product.price}</button>
             <button onClick={() => handleClick()}>
-                {console.log(cart)}
                 {cart.find((item) => item.title == product.title) ? "Added to Cart" : "Add to Cart"}    
             </button>
         </>  

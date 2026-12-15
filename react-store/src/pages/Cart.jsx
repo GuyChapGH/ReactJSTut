@@ -1,8 +1,16 @@
-export function Cart(cart, setCart) {
+export function Cart({cart, setCart}) {
 
     return (
         <>
-        <h2>This is the cart page</h2>
+        {cart.map((item) => {
+            return (
+                <>
+                <h2>{item.title}</h2>
+                <p>{item.desc}</p> 
+                </>
+        ) 
+    })}
         </>
+
     )
 }
