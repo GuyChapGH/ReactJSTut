@@ -1,5 +1,11 @@
 export function Cart({cart, setCart}) {
 
+    function handleClick(item) {
+        setCart(cart.filter((product) => product.title != item.title))
+    }
+
+
+
     return (
         <>
         {cart.map((item) => {
@@ -7,6 +13,8 @@ export function Cart({cart, setCart}) {
                 <>
                 <h2>{item.title}</h2>
                 <p>{item.desc}</p> 
+                <button onClick={() => handleClick(item)}>
+                Remove From Cart</button>
                 </>
         ) 
     })}
